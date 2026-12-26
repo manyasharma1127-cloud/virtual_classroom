@@ -2,6 +2,7 @@ import streamlit as st
 import base64
 import sqlite3
 import hashlib
+import os
 
 # ---------------- DATABASE ----------------
 conn = sqlite3.connect("users.db", check_same_thread=False)
