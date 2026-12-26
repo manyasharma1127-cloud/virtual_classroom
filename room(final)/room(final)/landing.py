@@ -23,7 +23,7 @@ def get_base64(file):
     with open(file, "rb") as f:
         return base64.b64encode(f.read()).decode()
 
-img = get_base64("bg.jpeg")
+img = get_base64(os.path.join(os.path.dirname(os.path.abspath(__file__)),"bg.jpeg"))
 
 
 # ---------------- SESSION STATE ----------------
